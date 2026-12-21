@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article that reports them."
+type: software
+title: "IWFP2: code and aggregate results for the Indigenous Wholistic Factors Project 2"
+authors:
+  - family-names: "de la Sierra"
+    given-names: "Valentín Quiroz"
+    affiliation: "Johns Hopkins University"
+    orcid: "https://orcid.org/0000-0002-9035-8094"
+license: MIT
+repository-code: "https://github.com/vqsierra/IWFP2"
+url: "https://doi.org/10.17605/OSF.IO/RKY9J"
+keywords:
+  - race classification
+  - suicidal ideation
+  - health surveillance
+  - American Indian and Alaska Native adolescents
+  - Native Hawaiian and Pacific Islander adolescents
